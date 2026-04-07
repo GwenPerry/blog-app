@@ -1,0 +1,21 @@
+:root{
+  --light-yellow: #ffde91;
+  background-color: var(--light-yellow);
+  font-family: "Boogaloo", sans-serif;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 20px;
+  overscroll-behavior: none;
+  
+}
+
+main{
+  background-color: var(--light-yellow);
+}
+
+body{
+  margin: 0;
+  height: 100%;
+  
+}
+

@@ -1,0 +1,66 @@
+
+
+.contactform{
+    
+    margin: 3rem;
+    background-color: var(--bg-light);
+    border: black 2px solid;
+    width: fit-content;
+    border-radius: 2px;
+}
+
+.contactform h3{
+    color: var(--text-dark);
+    margin: 0.6rem;
+    padding-top: 0.4rem;
+}
+
+.contactform button {
+    
+    margin-left: 353px;
+    height: 40px;
+    width: 70px;
+    padding: 0.2rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    border: none;
+    border-radius: 2px;
+    font-family: "Boogaloo", sans-serif;
+    font-weight: 500;
+    font-size: medium;
+    background-color: var(--text-dark);
+    color: var(--accent-yellow);
+    
+
+}
+
+.contactform button:hover{
+    background: var(--accent-yellow);
+    color: var(--text-dark);
+    font-weight: 500;
+    border: 2px var(--text-dark) solid;
+}
+
+.contactDiv input {
+    
+    margin: 0.5rem;
+    width: 400px;
+    padding: 0.3rem;
+    font-family: 'Boogaloo', sans-serif;
+    font-size: large;
+    margin: 0.6rem;
+    
+}
+
+
+
+.inquiryField {
+    height: 50px;
+}
+
+.containedform{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}

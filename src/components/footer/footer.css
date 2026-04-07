@@ -1,0 +1,21 @@
+:root{
+    --text-dark3: #1c1c1c;
+    
+}
+
+
+.copyright{
+    display: block;
+    text-align: center;
+    background-color: var(--text-dark3);
+    
+
+    
+}
+
+.copyright p{
+    margin:0;
+    padding: 0.8rem;
+    font-size: small;
+    color: var(--accent-yellow);
+}
